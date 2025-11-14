@@ -6,12 +6,11 @@ with open("README.md", "r", encoding="utf-8") as fh:
 setup(
     name="kelvin",
     version="0.1.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Kelvin",
     description="A package to demonstrate synchronous vs asynchronous CSV reading",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/kelvin-package",
+    url="https://github.com/kelvinnhim/kelvin-package",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",
